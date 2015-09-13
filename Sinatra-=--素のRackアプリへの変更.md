@@ -118,10 +118,10 @@ sessionとかについて
 ```.rb
 use Rack::Session::Cookie, secret: 'hogehoge'
 ```
-ってやってるからほとんど変わらない？
-flashについても同様。(そもそも模範解答だと使ってないけど）
-一応リポジトリ貼っとく。
-https://github.com/nakajima/rack-flash
-http://www.rubydoc.info/github/rack/rack/Rack/Session/Cookie
+ってやってるからほとんど変わらない？  
+flashについても同様。(そもそも模範解答だと使ってないけど）  
+一応リポジトリ貼っとく。  
+https://github.com/nakajima/rack-flash  
+http://www.rubydoc.info/github/rack/rack/Rack/Session/Cookie  
 
 この辺の知識でいけるかなあ。
