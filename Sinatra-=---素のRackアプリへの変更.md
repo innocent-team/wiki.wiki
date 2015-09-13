@@ -125,3 +125,6 @@ https://github.com/nakajima/rack-flash
 http://www.rubydoc.info/github/rack/rack/Rack/Session/Cookie  
 
 この辺の知識でいけるかなあ。
+
+以上を踏まえたテンプレ
+=
