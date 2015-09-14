@@ -1,6 +1,7 @@
 LinuxサーバーHACKSより
 
 不要サービスの静止
+=
  - portmap, rpc.mountd, rpc.nfsd
   - NFS関連らしい。
  - smbd, nmbd
