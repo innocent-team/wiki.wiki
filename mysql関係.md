@@ -59,3 +59,9 @@ http://blog.layer8.sh/ja/2011/12/23/mysql%E3%82%92%E9%AB%98%E9%80%9F%E5%8C%96%E3
 http://enterprisezine.jp/dbonline/detail/3829
 
 TODO:上のリンク読んで秘伝のmy.cnfのテンプレ作っとく
+とりあえずkazeburoという偉い人が設定したやつ  
+```
+innodb_buffer_pool_size = 1G
+innodb_flush_log_at_trx_commit = 0
+innodb_flush_method=O_DIRECT
+```
