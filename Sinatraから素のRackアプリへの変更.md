@@ -130,6 +130,8 @@ http://www.rubydoc.info/github/rack/rack/Rack/Session/Cookie
 =
 TODO
 
-プロファイリングについて
+ - プロファイリングについて
 StackProfがいいのかなあ（これも去年の模範解答からのアレだけど）
 適当にrack-midlleware挟むだけでよろしくやってくれてる感じはあるけど。調べる。（こうほ:ruby-prof, rack-lineprof)
+ - Unicorn代替
+https://github.com/kazeburo/rhebok がはやいとか。枯れてないのでコワイ気もするが、とりあえず上げておく。
