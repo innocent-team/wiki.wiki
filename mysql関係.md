@@ -35,3 +35,25 @@ show full columns from (table名);
 ```
 
 でスキーマが見れる。
+
+##MySQL
+MySQLは複数のmy.cnfから設定を読み込んている場合があるのでまず確認。
+
+```
+Neko-no-te% mysql --help | grep my.cnf
+                      order of preference, my.cnf, $MYSQL_TCP_PORT,
+/etc/my.cnf /etc/mysql/my.cnf /usr/etc/my.cnf ~/.my.cnf
+```
+現在の設定値などを確認するコマンド
+```
+mysql$> SHOW GLOBAL STATUS;
+mysql$> SHOW GLOBAL VARIABLES;
+```
+この２つの概念の違いはあんまりわかってないけど、設定値はこの２つ叩けばとりあえず出てくる。
+
+この辺参考に適当なパラメータ入れる？
+
+http://qiita.com/muran001/items/14f19959d4723ffc29cc  
+http://www.oracle.com/technetwork/jp/ondemand/database/mysql/mysql-perftun-1484759-ja.pdf  
+http://blog.layer8.sh/ja/2011/12/23/mysql%E3%82%92%E9%AB%98%E9%80%9F%E5%8C%96%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%8D%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0/  
+http://enterprisezine.jp/dbonline/detail/3829
