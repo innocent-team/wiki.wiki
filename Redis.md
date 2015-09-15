@@ -1,7 +1,7 @@
 # 基本
 読む: http://redis.shibu.jp/  
  - インストール
-Debian系: `sudo apt-get installl redis-server`
+Debian系: `sudo apt-get installl redis-server`  
 CentOS系:
 
 ```
