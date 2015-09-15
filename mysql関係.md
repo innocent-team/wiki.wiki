@@ -57,3 +57,5 @@ http://qiita.com/muran001/items/14f19959d4723ffc29cc
 http://www.oracle.com/technetwork/jp/ondemand/database/mysql/mysql-perftun-1484759-ja.pdf  
 http://blog.layer8.sh/ja/2011/12/23/mysql%E3%82%92%E9%AB%98%E9%80%9F%E5%8C%96%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%8D%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0/  
 http://enterprisezine.jp/dbonline/detail/3829
+
+TODO:上のリンク読んで秘伝のmy.cnfのテンプレ作っとく
