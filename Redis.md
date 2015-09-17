@@ -11,7 +11,8 @@ rpm -ivh redis-2.4.10-1.el6.x86_64.rpm
 chkconfig redis on
 ```
 ほんで`redis-server`で起動する。  
-
+`/etc/redis/redis.conf`に色々設定する。  
+[和訳](https://github.com/tokuhy/conf-jp/blob/master/redis.2.8.x.conf)があるのでコレを読んだら良い？  
 ## Rubyでの利用
 [redis-rb](https://github.com/redis/redis-rb)というのと[hiredis-rb](https://github.com/redis/hiredis-rb)というのがある。
 後者は単体でも使えるけどインターフェースが悪い。両方reuiqreすると、インターフェースはredis-rbでバックエンドでhiredis使ってくれるらしいのでそうするのが一番賢いっぽい。  
