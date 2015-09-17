@@ -65,3 +65,4 @@ innodb_buffer_pool_size = 1G
 innodb_flush_log_at_trx_commit = 0
 innodb_flush_method=O_DIRECT
 ```
+反映 `service mysqld restart`
