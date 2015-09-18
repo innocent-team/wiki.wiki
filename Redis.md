@@ -34,3 +34,5 @@ chkconfig redis on
 
 rubyならredis-lockを使うと良い
 [redis-lock](https://github.com/PatrickTulskie/redis-lock)
+
+中ではSETNXとかを使って実装されている
