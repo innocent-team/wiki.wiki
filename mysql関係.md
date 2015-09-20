@@ -36,6 +36,14 @@ show full columns from (table名);
 
 でスキーマが見れる。
 
+## インデックスを張る
+```mysql
+CREATE TABLE テーブル名(カラム名 型,カラム名 型, ... INDEX(カラム名);
+or
+CREATE INDEX インデックス名 ON テーブル名(カラム名);
+or
+ALTER TABLE テーブル名 ADD INDEX インデックス名(カラム名);
+```
 ##MySQL
 MySQLは複数のmy.cnfから設定を読み込んている場合があるのでまず確認。
 
