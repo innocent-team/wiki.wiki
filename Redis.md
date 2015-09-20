@@ -54,7 +54,7 @@ index張ったsqlは遅くないです。単純にuserをidから抽出するみ
 
 [redigo](https://github.com/garyburd/redigo) ってのがあります。`4p-nonylene` ブランチとかサンプルコード見ればよさそう。
 
-コネクションプールはちゃんと実装して(http://godoc.org/github.com/garyburd/redigo/redis#Pool, https://github.com/nonylene/isucon-practice/commit/90e49e881dcb98e623e287ee6b8a3214a37c48b0)使いましょう。
+コネクションプールはちゃんと実装して(http://godoc.org/github.com/garyburd/redigo/redis#Pool, https://github.com/nonylene/isucon-practice/commit/90e49e881dcb98e623e287ee6b8a3214a37c48b0 )使いましょう。
 
 ## 使えるデータ構造
 
