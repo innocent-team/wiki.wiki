@@ -8,6 +8,7 @@
 slow_query_log = 1
 slow_query_log_file = mysql-slow.log
 long_query_time = 0.5 #slow query time
+log-queries-not-using-indexes
 ```
 
 すると吉。timeを0にすると全部のクエリ解析できます。
