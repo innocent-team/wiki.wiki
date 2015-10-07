@@ -21,6 +21,31 @@ $ mysqldumpslow -s t mysql-slow.log > slow-parsed.log
 
 とかでクエリあたりにかかる時間がわかる。
 
+## 詳細なクエリの解析
+`show profile for query 1`で最新実行クエリのプロファイリングが見れる。これでそのクエリのどの段階に時間がかかっているのかがわかる。  
+[レファレンスのリンク](http://dev.mysql.com/doc/refman/5.6/ja/show-profile.html)
+
+もっと詳細に見たいなら、[information_schemaのprofiling table](http://dev.mysql.com/doc/refman/5.6/ja/profiling-table.html)を利用して、
+```
+# query実行後
+set @query_id = 1
+SELECT STATE, SUM(DURATION),AS TOTAL_R,
+  ROUND(
+    100 * SUM(DURATION) / 
+      (SELECT SUM(DURATION)
+      FROM INFORMATION_SCHEMA.PROFILING
+      WHERE QUERY_ID = @query_id
+    ), 2) AS Pct_R,
+    COUNT(*) AS Calls,
+    SUM(DURATION) / COUNT(*) AS "R/CALL"
+  FROM INFORMATION_SCHEMA.PROFILING
+  WHERE QUERY_ID = @query_id
+  GROUP BY STATE
+  ORDER BY Total_R DESC;
+```
+でできる。（.sqlとして実行したほうがいいかも）
+
+またあるクエリの実行後に`show status`コマンドで、MySQLが行った操作のカウンタが見れる。
 ## 初期状態でデータベースを選択
 
 rootさんのpasswordというパスワードでisuconデータベースを見る場合
@@ -44,6 +69,11 @@ or
 CREATE INDEX インデックス名 ON テーブル名(カラム名);
 or
 ALTER TABLE テーブル名 ADD INDEX インデックス名(カラム名);
+
+Note:  
+ - 何かしらの操作が適用された結果にはインデックスは利用できないので注意すること（例えば`where id +4 = 5`とか`DATE(created_at)`とか。）  
+ - 複合（複数列）インデックスを作成する際は選択性の高いカラムから順にインデックスを作っていく。また、作成した後は可能ならちゃんとそれが効用を発揮しているかexplainあたりで確認しよう（後述）
+
 ```
 ##MySQL
 MySQLは複数のmy.cnfから設定を読み込んている場合があるのでまず確認。
@@ -60,6 +90,9 @@ mysql$> SHOW GLOBAL VARIABLES;
 ```
 この２つの概念の違いはあんまりわかってないけど、設定値はこの２つ叩けばとりあえず出てくる。
 
+ただ、このあたりの結果を見ても解釈、解決方法がわからないとあんまり意味がない。
+TODO: 調べる
+
 この辺参考に適当なパラメータ入れる？
 
 http://qiita.com/muran001/items/14f19959d4723ffc29cc  
@@ -75,3 +108,5 @@ innodb_flush_log_at_trx_commit = 0
 innodb_flush_method=O_DIRECT
 ```
 反映 `service mysqld restart`
+
+## テーブル、データのバックアップ
