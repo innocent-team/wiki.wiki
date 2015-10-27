@@ -1,3 +1,7 @@
+## MySQL5.7が欲しい
+
+[Download MySQL APT Repository](http://dev.mysql.com/downloads/repo/apt/)
+5.7もちゃんとaptとかyumで入る、めでたい
 
 ## mysqldumpslow
 
