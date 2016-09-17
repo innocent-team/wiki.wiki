@@ -10,7 +10,7 @@
 ```
 [mysqld]
 slow_query_log = 1
-slow_query_log_file = mysql-slow.log
+slow_query_log_file = /var/log/mysql/mysql-slow.log
 long_query_time = 0.5 #slow query time
 log-queries-not-using-indexes
 ```
