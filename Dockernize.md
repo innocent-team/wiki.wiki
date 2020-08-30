@@ -8,7 +8,7 @@
 - WSL2 では Permission denied で怒られるので他の OS と共通に使うことを考えると使わないほうが良い
 - mac だと volume が遅いので `:delegated` つける
 
-### isucon9 予選での例
+## isucon9 予選での例
 
 ```yaml
 version: '3'
