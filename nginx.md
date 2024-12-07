@@ -9,5 +9,3 @@ location ~ ^(favicon.ico|/fonts|/js|/css) {
   gunzip on; # optional
 }
 ```
-
-https://github.com/non117/isucon7/blob/master/conf/web/etc/nginx/sites-enabled/nginx.conf とか見ると良い
